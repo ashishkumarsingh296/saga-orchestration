@@ -1,0 +1,7 @@
+com\ashish\events\BookingPaymentEvent.class
+com\ashish\events\SeatReservedEvent.class
+com\ashish\events\SeatReservedCommands.class
+com\ashish\response\BookingResponse.class
+com\ashish\events\BookingCreatedEvent.class
+com\ashish\request\BookingRequest.class
+com\ashish\common\KafkaConfigProperties.class

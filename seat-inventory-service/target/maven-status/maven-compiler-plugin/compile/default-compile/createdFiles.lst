@@ -1,0 +1,8 @@
+com\ashish\repository\SeatInventoryRepository.class
+com\ashish\service\SeatInventoryService.class
+com\ashish\messaging\SeatReserveProducer.class
+com\ashish\SeatInventoryServiceApplication.class
+com\ashish\listener\SeatReservationConsumer.class
+com\ashish\entity\SeatInventory$SeatInventoryBuilder.class
+com\ashish\entity\SeatInventory.class
+com\ashish\utils\enums\SeatStatus.class

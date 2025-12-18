@@ -1,0 +1,7 @@
+E:\javaallversion\saga-orchestration-main\seat-inventory-service\src\main\java\com\ashish\entity\SeatInventory.java
+E:\javaallversion\saga-orchestration-main\seat-inventory-service\src\main\java\com\ashish\listener\SeatReservationConsumer.java
+E:\javaallversion\saga-orchestration-main\seat-inventory-service\src\main\java\com\ashish\messaging\SeatReserveProducer.java
+E:\javaallversion\saga-orchestration-main\seat-inventory-service\src\main\java\com\ashish\repository\SeatInventoryRepository.java
+E:\javaallversion\saga-orchestration-main\seat-inventory-service\src\main\java\com\ashish\SeatInventoryServiceApplication.java
+E:\javaallversion\saga-orchestration-main\seat-inventory-service\src\main\java\com\ashish\service\SeatInventoryService.java
+E:\javaallversion\saga-orchestration-main\seat-inventory-service\src\main\java\com\ashish\utils\enums\SeatStatus.java
